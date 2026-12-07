@@ -1,5 +1,5 @@
 # 🎵 ZMusic
-
+# HIỆN TẠI ,ZMUSIC ĐÃ CÓ BẢN KẾ THỪA LÀ TMUSIC , PHIÊN BẢN NÀY SẼ KHÔNG CÒN ĐƯỢC TIẾP TỤC CẬP NHẬT !
 ZMusic là ứng dụng nghe nhạc trực tuyến chất lượng cao, miễn phí và không quảng cáo, được xây dựng và phát triển độc lập trên nền tảng Compose Multiplatform dành cho Android, macOS và Windows.
 
 Phiên bản phát hành: **v1.3.0.2**
